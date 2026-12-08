@@ -128,14 +128,8 @@ def main() -> None:
     files = sorted(DATA_DIR.glob("*.geojson")) + sorted(DATA_DIR.glob("*.json"))
     files = [p for p in files if not p.name.endswith(".source.json")]
     if not files:
-        st.warning("В data/raw пока нет выгрузки. Скачайте файл своего региона.")
-        st.code(
-            "python data/assign_region.py YOUR_GITHUB_USERNAME\n"
-            "python data/import_data.py /path/to/region.geojson.zip",
-            language="bash",
-        )
+        st.info("Скачайте GeoJSON Брянской области и поместите файл в data/raw. Инструкция есть в README проекта.")
         st.link_button("Открыть данные «Карты ДТП»", "https://dtp-stat.ru/opendata/")
-        st.markdown("Инструкция находится в `data/README.md` репозитория.")
         return
 
     selected_path = st.sidebar.selectbox(
