@@ -1,0 +1,9 @@
+{
+  "imported_at_utc": "2026-09-14T14:39:37.823617+00:00",
+  "downloaded_filename": "brianskaia-oblast.geojson",
+  "archive_member": "brianskaia-oblast.geojson",
+  "sha256": "f463b26028d89a6b68c8b8eeda004e06360d5de02cc202d4ae546221b21fdf31",
+  "records": 10130,
+  "source_page": "https://dtp-stat.ru/opendata/",
+  "note": "Источник и дату скачивания подтвердите в solution/analysis.md."
+}
